@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/nport" xmlns:com="http://www.sec.gov/edgar/common" xmlns:ncom="http://www.sec.gov/edgar/nportcommon" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <headerData>
+    <submissionType>NPORT-P</submissionType>
+    <isConfidential>false</isConfidential>
+    <filerInfo>
+
+      <filer>
+        <issuerCredentials>
+          <cik>0001450011</cik>
+          <ccc>XXXXXXXX</ccc>
+        </issuerCredentials>
+      </filer>
+
+
+      <seriesClassInfo>
+        <seriesId>S000026343</seriesId>
+        <classId>C000079104</classId>
+      </seriesClassInfo>
+
+
+    </filerInfo>
+  </headerData>
+  <formData>
+    <genInfo>
+      <regName>PIMCO ETF Trust</regName>
+      <regFileNumber>811-22250</regFileNumber>
+      <regCik>0001450011</regCik>
+      <regLei>5493004M9TBGFQUJ6D27</regLei>
+      <regStreet1>650 Newport Center Drive</regStreet1>
+      <regCity>Newport Beach</regCity>
+      <regStateConditional regCountry="US" regState="US-CA"/>
+      <regZipOrPostalCode>92660</regZipOrPostalCode>
+      <regPhone>(888) 400-4383</regPhone>
+      <seriesName>PIMCO 15+ Year U.S. TIPS Index Exchange-Traded Fund</seriesName>
+      <seriesId>S000026343</seriesId>
+      <seriesLei>3F1HFKVLWGGDZCMWXY79</seriesLei>
+      <repPdEnd>2026-06-30</repPdEnd>
+      <repPdDate>2025-12-31</repPdDate>
+      <isFinalFiling>N</isFinalFiling>
+    </genInfo>
+    <fundInfo>
+      <totAssets>688011879.850000</totAssets>
+      <totLiabs>2765327.850000</totLiabs>
+      <netAssets>685246552.000000</netAssets>
+      <assetsAttrMiscSec>0.000000</assetsAttrMiscSec>
+      <assetsInvested>0.000000</assetsInvested>
+      <amtPayOneYrBanksBorr>0.000000</amtPayOneYrBanksBorr>
+      <amtPayOneYrCtrldComp>0.000000</amtPayOneYrCtrldComp>
+      <amtPayOneYrOthAffil>0.000000</amtPayOneYrOthAffil>
+      <amtPayOneYrOther>0.000000</amtPayOneYrOther>
+      <amtPayAftOneYrBanksBorr>0.000000</amtPayAftOneYrBanksBorr>
+      <amtPayAftOneYrCtrldComp>0.000000</amtPayAftOneYrCtrldComp>
+      <amtPayAftOneYrOthAffil>0.000000</amtPayAftOneYrOthAffil>
+      <amtPayAftOneYrOther>0.000000</amtPayAftOneYrOther>
+      <delayDeliv>0.000000</delayDeliv>
+      <standByCommit>0.000000</standByCommit>
+      <liquidPref>0.000000</liquidPref>
+      <cshNotRptdInCorD>307920.230000</cshNotRptdInCorD>
+      <curMetrics>
+        <curMetric>
+          <curCd>USD</curCd>
+          <intrstRtRiskdv01 period10Yr="678163.493371" period1Yr="0.000000" period30Yr="618409.882562" period3Mon="0.000000" period5Yr="0.000000"/>
+          <intrstRtRiskdv100 period10Yr="60996015.170881" period1Yr="0.000000" period30Yr="54934597.655986" period3Mon="0.000000" period5Yr="0.000000"/>
+        </curMetric>
+      </curMetrics>
+      <creditSprdRiskInvstGrade period10Yr="0.000000" period1Yr="0.000000" period30Yr="0.000000" period3Mon="0.000000" period5Yr="0.000000"/>
+      <creditSprdRiskNonInvstGrade period10Yr="0.000000" period1Yr="0.000000" period30Yr="0.000000" period3Mon="0.000000" period5Yr="0.000000"/>
+      <isNonCashCollateral>N</isNonCashCollateral>
+      <returnInfo>
+        <monthlyTotReturns>
+          <monthlyTotReturn classId="C000079104" rtn1="1.487408" rtn2="-0.705905" rtn3="-1.992830"/>
+        </monthlyTotReturns>
+        <othMon1 netRealizedGain="-1192277.66" netUnrealizedAppr="8287795.48"/>
+        <othMon2 netRealizedGain="-1020687.560000" netUnrealizedAppr="-6496413.810000"/>
+        <othMon3 netRealizedGain="-1748213.830000" netUnrealizedAppr="-14903736.100000"/>
+      </returnInfo>
+      <mon1Flow redemption="5387096.200000" reinvestment="0.000000" sales="18965752.550000"/>
+      <mon2Flow redemption="0.000000" reinvestment="0.000000" sales="0.000000"/>
+      <mon3Flow redemption="10484368.600000" reinvestment="0.000000" sales="7810425.700000"/>
+
+      <varInfo>
+
+        <fundsDesignatedInfo>
+          <nameDesignatedIndex>ICE BofA 15+Year US Inflation-Linked Treasury Index</nameDesignatedIndex>
+          <indexIdentifier>G8QI4PM</indexIdentifier>
+
+        </fundsDesignatedInfo>
+
+      </varInfo>
+    </fundInfo>
+    <invstOrSecs>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/55 2.375</title>
+        <cusip>912810UH9</cusip>
+        <identifiers>
+          <isin value="US912810UH94"/>
+        </identifiers>
+        <balance>26822428.780000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>25471878.180000</valUSD>
+        <pctVal>3.71718</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2055-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.375</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/45 0.75</title>
+        <cusip>912810RL4</cusip>
+        <identifiers>
+          <isin value="US912810RL44"/>
+        </identifiers>
+        <balance>83632436.480000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>61050005.980000</valUSD>
+        <pctVal>8.9092</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2045-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>0.75</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/42 0.75</title>
+        <cusip>912810QV3</cusip>
+        <identifiers>
+          <isin value="US912810QV35"/>
+        </identifiers>
+        <balance>79019020.260000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>61588038.370000</valUSD>
+        <pctVal>8.98772</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2042-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>0.75</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/41 2.125</title>
+        <cusip>912810QP6</cusip>
+        <identifiers>
+          <isin value="US912810QP66"/>
+        </identifiers>
+        <balance>48188484.400000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>47223390.490000</valUSD>
+        <pctVal>6.89145</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2041-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.125</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/46 1</title>
+        <cusip>912810RR1</cusip>
+        <identifiers>
+          <isin value="US912810RR14"/>
+        </identifiers>
+        <balance>84977917.020000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>64143506.350000</valUSD>
+        <pctVal>9.36065</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2046-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/50 0.25</title>
+        <cusip>912810SM1</cusip>
+        <identifiers>
+          <isin value="US912810SM18"/>
+        </identifiers>
+        <balance>50104086.140000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>28880532.870000</valUSD>
+        <pctVal>4.21462</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2050-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>0.25</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/54 2.125</title>
+        <cusip>912810TY4</cusip>
+        <identifiers>
+          <isin value="US912810TY47"/>
+        </identifiers>
+        <balance>48979955.310000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>44056480.900000</valUSD>
+        <pctVal>6.42929</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2054-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.125</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/49 1</title>
+        <cusip>912810SG4</cusip>
+        <identifiers>
+          <isin value="US912810SG40"/>
+        </identifiers>
+        <balance>58399845.350000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>42059319.250000</valUSD>
+        <pctVal>6.13784</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2049-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/47 0.875</title>
+        <cusip>912810RW0</cusip>
+        <identifiers>
+          <isin value="US912810RW09"/>
+        </identifiers>
+        <balance>77842710.600000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>56192850.720000</valUSD>
+        <pctVal>8.20038</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2047-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>0.875</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/43 0.625</title>
+        <cusip>912810RA8</cusip>
+        <identifiers>
+          <isin value="US912810RA88"/>
+        </identifiers>
+        <balance>78244738.780000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>58301224.470000</valUSD>
+        <pctVal>8.50807</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2043-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>0.625</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/44 1.375</title>
+        <cusip>912810RF7</cusip>
+        <identifiers>
+          <isin value="US912810RF75"/>
+        </identifiers>
+        <balance>86016037.120000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>72098908.100000</valUSD>
+        <pctVal>10.5216</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2044-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.375</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/53 1.5</title>
+        <cusip>912810TP3</cusip>
+        <identifiers>
+          <isin value="US912810TP30"/>
+        </identifiers>
+        <balance>27846496.140000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>21736478.940000</valUSD>
+        <pctVal>3.17207</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2053-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.5</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/52 0.125</title>
+        <cusip>912810TE8</cusip>
+        <identifiers>
+          <isin value="US912810TE82"/>
+        </identifiers>
+        <balance>45068169.460000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>23873404.370000</valUSD>
+        <pctVal>3.48391</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2052-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>0.125</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/48 1</title>
+        <cusip>912810SB5</cusip>
+        <identifiers>
+          <isin value="US912810SB52"/>
+        </identifiers>
+        <balance>71483273.820000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>52276567.370000</valUSD>
+        <pctVal>7.62887</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2048-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UNITED STATES GOVT</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>TSY INFL IX N/B 02/51 0.125</title>
+        <cusip>912810SV1</cusip>
+        <identifiers>
+          <isin value="US912810SV17"/>
+        </identifiers>
+        <balance>46771060.740000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>25295654.880000</valUSD>
+        <pctVal>3.69147</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2051-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>0.125</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+    </invstOrSecs>
+    <explntrNotes>
+      <explntrNote note="Total returns do not deduct sales loads and redemption fees." noteItem="B.5.a"/>
+
+      <explntrNote note="To the extent an instrument's maturity date, termination date, expiration date, or settlement date does not exist or is not available as of period end, and is required for reporting, the registrant will disclose 12/31/2500." noteItem="C.11.c.vi"/>
+      <explntrNote note="A negative balance, which may be due to such circumstances as a net overdraft as of the reporting period-end, is reported as $0 in Item B.2.f - Cash and cash equivalents not reported in Parts C and D.  This is done in order to conform to the technical constraints of the XML type, which do not allow negative values in B.2.f." noteItem="B.2.f"/>
+      <explntrNote note="To the extent an instrument's maturity date, termination date, expiration date, or settlement date does not exist or is not available as of period end, and is required for reporting, the registrant will disclose 12/31/2500." noteItem="C.11.d.iii"/>
+      <explntrNote note="To the extent an instrument's maturity date, termination date, expiration date, or settlement date does not exist or is not available as of period end, and is required for reporting, the registrant will disclose 12/31/2500." noteItem="C.11.e.iii"/>
+      <explntrNote note="The form requires the filer to report ISO country codes and certain supranational entities are not on the ISO country code list.  Instruments issued by or economic exposure to a supranational entity may be disclosed as N/A." noteItem="C.5.a"/>
+      <explntrNote note="To the extent an instrument's maturity date, termination date, expiration date, or settlement date does not exist or is not available as of period end, and is required for reporting, the registrant will disclose 12/31/2500." noteItem="C.11.f.ii"/>
+    </explntrNotes>
+    <signature>
+      <ncom:dateSigned>2026-02-27</ncom:dateSigned>
+      <ncom:nameOfApplicant>PIMCO ETF Trust</ncom:nameOfApplicant>
+      <ncom:signature>/s/ Bijal Parikh</ncom:signature>
+      <ncom:signerName>Bijal Parikh</ncom:signerName>
+      <ncom:title>Treasurer</ncom:title>
+    </signature>
+  </formData>
+</edgarSubmission>
