@@ -1,0 +1,31 @@
+Frozen rule: enter when the gap is at or above 0.7 (after 3 months below), hold 12 months, stop if the 20-year breakeven falls 63 bp
+
+Built on (in sample, rebuilt from yields): 2003-01 to 2014-12
+ signal  gap   entry    exit  stopped  result  worst
+2007-06 0.72 2007-07 2008-07    False    -0.5   -1.6
+2008-09 0.74 2008-10 2008-11     True   -10.1  -10.1
+  closed trades 2: average -5.3, positive 0 of 2, stopped 1
+
+The test (out of sample, LTPZ and TLT themselves): 2015-01 to 2026-11
+ signal   gap   entry    exit  stopped  result  worst
+2015-09 0.740 2015-10 2016-10    False     0.7   -5.0
+2018-12 0.710 2019-01 2020-01    False    -3.9   -5.9
+2026-10 0.862 2026-11    open    False     NaN    NaN
+  closed trades 2: average -1.6, positive 1 of 2, stopped 0
+
+Same test on the yield rebuild, as a check: 2015-01 to 2026-11
+ signal   gap   entry    exit  stopped  result  worst
+2015-09 0.740 2015-10 2016-10    False     2.0   -6.1
+2018-12 0.710 2019-01 2020-01    False    -3.0   -5.5
+2026-10 0.862 2026-11    open    False     NaN    NaN
+  closed trades 2: average -0.5, positive 1 of 2, stopped 0
+
+Bootstrap by episode, all closed episodes (in-sample rebuilt + out-of-sample funds): n=4, mean -3.5, 90% range -7.4 to -0.2, share of resamples above zero 4%
+
+Bootstrap by episode, out of sample only: n=2, mean -1.6, 90% range -3.9 to +0.7, share of resamples above zero 25%
+
+Today: gap 0.93 (2026-11), rule threshold 0.7; months at or above in the current run: 2
+Open trade: 20-year breakeven at entry (30 Nov 2026) 2.32%, frozen stop level 1.69%; latest 2.30% (03 Dec 2026)
+Episodes needed to detect a true average of +2 points (80% power, 5% two-sided), with episode sd 4.8: about 46
+Episodes needed to detect a true average of +3 points (80% power, 5% two-sided), with episode sd 4.8: about 20
+  at roughly five episodes in 20 years, that is decades of history

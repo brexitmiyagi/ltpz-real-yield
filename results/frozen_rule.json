@@ -1,0 +1,11 @@
+{
+  "frozen_with_data_to": "2014-12-31",
+  "entry_gap": 0.7,
+  "stop_bp": 63,
+  "horizon_months": 12,
+  "reset_months_below": 3,
+  "breakeven_for_stop": "20-year (DGS20 - DFII20); the 30-year real yield series only starts in 2010",
+  "act_after": "the end of the month after the gap reading, when it would have been published",
+  "in_sample_months": 144,
+  "in_sample_gap_median": 0.32
+}

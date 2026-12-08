@@ -1,0 +1,31 @@
+October 2025 CPI-U (NSA) published by BLS: missing
+Fallback: Sep 2025 324.800 x (Sep 2025 / Sep 2024 315.301)^(1/12) = 325.604
+Treasury reference CPI for 1 Jan 2026: 325.604
+Reference CPI 1 Feb 2026 (November CPI): 324.122
+  change in TIPS principal over January 2026: -0.46% (index ratio 1.41622 -> 1.40977, 2043 bond)
+  back above the 1 Jan level on: 2026-04-08
+  CPI-U (SA) year to Dec 2025: 2.65%
+
+CPI-U level held down Oct 2025 - Mar 2026 by the rent/OER carry-forward (BLS MLR counterfactuals x Dec 2025 weights)
+  backcast                 0.108%
+  interpolate              0.091%
+  forecast                 0.145%
+  categorical_no_agebias   0.162%
+  categorical_agebias      0.196%
+  range 0.09% to 0.20%; interpolation (lowest error in BLS's own test) 0.09%
+  TIPS reference CPI dates affected: 1 Feb to 30 Jun 2026 (Nov 2025 - Mar 2026 CPI); corrected from 1 Jul 2026 (Apr 2026 CPI)
+  CPI-U (NSA) March to April 2026: 0.85%
+
+LTPZ distributions by ex-date (Seeking Alpha dividend history)
+  2025-11-03  $0.22
+  2025-12-01  $0.20
+  2025-12-31  $0.20
+  2026-04-01  $0.02
+  2026-05-01  $0.53
+  2026-06-01  $0.70
+  2026-07-01  $0.63
+  2026-08-03  $0.46
+  2026-11-02  $0.43
+  2026-12-01  $0.43
+  months with no distribution: 2026-01, 2026-02, 2026-03, 2026-09, 2026-10
+  May-Jul 2026 total $1.86

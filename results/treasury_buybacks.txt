@@ -1,0 +1,37 @@
+Long TIPS buybacks (TIPS bucket ending at 30 years), $bn
+  2024-04-17  7.5Y to 30Y  max 0.20  offered 1.053  accepted 0.200  (100% of max)
+  2024-07-10  7.5Y to 30Y  max 0.50  offered 0.728  accepted 0.053  (11% of max)
+  2024-09-17  7.5Y to 30Y  max 0.50  offered 0.881  accepted 0.153  (31% of max)
+  2024-10-23  7.5Y to 30Y  max 0.50  offered 0.977  accepted 0.323  (65% of max)
+  2024-12-17  7.5Y to 30Y  max 0.50  offered 1.494  accepted 0.500  (100% of max)
+  2025-01-28  7.5Y to 30Y  max 0.50  offered 1.616  accepted 0.500  (100% of max)
+  2025-03-26  7.5Y to 30Y  max 0.50  offered 2.028  accepted 0.407  (81% of max)
+  2025-05-01  7.5Y to 30Y  max 0.50  offered 0.887  accepted 0.179  (36% of max)
+  2025-06-25  7.5Y to 30Y  max 0.50  offered 2.005  accepted 0.500  (100% of max)
+  2025-08-06  7.5Y to 30Y  max 0.50  offered 1.629  accepted 0.500  (100% of max)
+  2025-11-12  10Y to 30Y   max 0.50  offered 1.392  accepted 0.142  (28% of max)
+  2025-12-23  10Y to 30Y   max 0.50  offered 1.190  accepted 0.108  (22% of max)
+  2026-03-25  10Y to 30Y   max 0.50  offered 0.757  accepted 0.110  (22% of max)
+  2026-05-28  10Y to 30Y   max 0.50  offered 0.784  accepted 0.091  (18% of max)
+  2026-09-15  10Y to 30Y   max 0.50  offered 2.088  accepted 0.500  (100% of max)
+  10-to-30-year bucket: 5 operations since 2025-11-12; filled to the max 1 time(s), last 2026-09-15; the 4 before it took $0.091bn to $0.142bn
+
+20-to-30-year nominal buyback size changes:
+  from 2024-04-03: max $0.2bn per operation
+  from 2024-06-05: max $2.0bn per operation
+  from 2026-09-24: max $6.0bn per operation
+
+November 2026 refunding quarter, liquidity-support capacity: long nominals (10-30y) $48.0bn in 8 operations, long TIPS (10-30y) $0.5bn
+  long TIPS share of long buyback capacity: 1.0%
+Debt maturing after Oct 2036: nominal $5,405.8bn, TIPS $435.5bn -> TIPS 7.5% of long debt
+  (check: all TIPS by CUSIP $2,157.4bn)
+  TIPS maturing after Oct 2041 (LTPZ's range): $376.0bn
+
+15 Sep 2026 long TIPS buyback, accepted bonds
+  2040 2.125%  $275m at 92.255  -> real yield 2.82%
+  2042 0.750%  $55m at 72.900  -> real yield 2.95%
+  2045 0.750%  $85m at 67.596  -> real yield 3.07%
+  2048 1.000%  $70m at 67.278  -> real yield 3.10%
+  2050 0.250%  $10m at 52.695  -> real yield 3.11%
+  2051 0.125%  $5m at 49.250  -> real yield 3.11%
+  20y and 30y TIPS that day (FRED): 2.90%, 3.07%

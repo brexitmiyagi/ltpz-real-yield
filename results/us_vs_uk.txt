@@ -1,0 +1,10 @@
+Breakeven changes, bp (UK RPI inflation spot curve vs US CPI breakevens), to 2026-12-03
+  since 31 Dec 2025 : US 10y  -12, 20y  -10, 30y  -10 | UK 10y  +16, 20y   +2, 30y   -1
+  since 30 Jun 2026 : US 10y  -11, 20y   -9, 30y   -6 | UK 10y   +0, 20y   -3, 30y   -7
+  since 30 Sep 2026 : US 10y  -23, 20y  -20, 30y  -19 | UK 10y  -30, 20y  -24, 30y  -25
+
+US minus UK 20-year breakeven, change since 30 Sep: +4 bp; 3-month changes since 2010: sd 19 bp, today's move at percentile 58
+  level now -87 bp; percentile since 2010 87 (low = US cheap relative to UK)
+  monthly changes since 2015 move together: correlation 0.30
+Cleveland 10y inflation compensation Sep -> Nov 2026: 3.01 -> 3.13; 10y breakeven 2.35 -> 2.20
+Brent 30 Sep -> 1 Dec 2026: 115.91 -> 98.28

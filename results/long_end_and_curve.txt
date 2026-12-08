@@ -1,0 +1,29 @@
+1. Expected inflation (Cleveland) minus the breakeven, no risk premium, monthly averages
+  10y: 0.47 in Nov 2026 (EI 2.67, breakeven 2.16); median since 2003 -0.04; percentile 97; last at or above: Mar 2009
+  20y: 0.31 in Nov 2026 (EI 2.65, breakeven 2.32); median since 2004 -0.08; percentile 91; last at or above: Mar 2020
+  30y: 0.49 in Nov 2026 (EI 2.66, breakeven 2.14); median since 2010 0.12; percentile 98; last at or above: Mar 2020
+
+2. The 20-year kink, daily, bp: 20y minus the average of 10y and 30y
+  nominal    : now +22.0  median since Feb 2010 +18.5  percentile  62
+  real (TIPS): now  +4.5  median since Feb 2010  +7.5  percentile  33
+  breakeven  : now +17.5  median since Feb 2010  +7.0  percentile  85
+  breakevens now: 10y 2.13, 20y 2.30, 30y 2.12; 20y kink above its median by 10.5 bp
+  entry without the kink: 30y alone 2.12; 20y with its median kink 2.19; average 2.16
+
+   Do long breakevens move with the 10-year? 12-month changes, bp (month-end)
+  be20 on be10 since 2011: beta 0.88, R2 0.93
+  be30 on be10 since 2011: beta 0.73, R2 0.90
+  months with gap >= 0.7 (n=14): next-12m change, 10y breakeven mean +76 bp, 20y +64 bp; P&L per $100 at 8.6 vs 18.1 years of duration: +6.5 vs +11.6 points
+
+3. Curve risk in the switch (monthly fund returns, %, on yield changes in bp)
+  long_be      : +0.159 per bp (t +25.4)
+  n30          : +0.018 per bp (t +5.7)
+  curve_10s30s : +0.022 per bp (t +2.1)
+  R2 0.93, n=201; a 25 bp move in 10s30s alone is worth +0.5 points
+  share of rate risk in bonds under 20 years to maturity: LTPZ 34%, TLT 0%
+  bucket-matched hedge for $82 of LTPZ: about $43 of TLH (duration 11.58) and $66 of TLT (duration 14.91)
+
+4. The gap regression, in and out of sample (12-month change in gap on its level)
+  monthly gap: 2003-2014 slope -0.67 (t -4.3); 2015 on, refit slope -0.67 (t -3.8); out-of-sample R2 0.32; direction right 66% of 131 months; when >= 0.6 after 2015 the gap narrowed in 93% of 14
+    applied to today's 0.93: pre-2015 fit predicts -0.45
+  3-month average gap: 2003-2014 slope -0.65 (t -4.0); 2015 on, refit slope -0.63 (t -3.3); out-of-sample R2 0.30; direction right 66% of 131 months; when >= 0.6 after 2015 the gap narrowed in 100% of 11

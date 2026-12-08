@@ -1,0 +1,16 @@
+Long TIPS auctions since March 2010 with full windows: 41
+  30y real yield, 5 days before   : mean  +0.9 bp  median  +0.0  t +0.7  rose in 49%
+  30y real yield, 5 days after    : mean  -3.4 bp  median  -3.0  t -2.4  rose in 34%
+  30y breakeven, 5 days before    : mean  +0.1 bp  median  -1.0  t +0.1  rose in 46%
+  30y breakeven, 5 days after     : mean  +2.5 bp  median  +2.0  t +2.7  rose in 66%
+  30y breakeven, 10 days before   : mean  -1.0 bp  median  -2.0  t -0.8  rose in 39%
+  30y breakeven, 10 days after    : mean  +3.2 bp  median  +3.0  t +2.8  rose in 73%
+  for comparison, any 5-day change in the 30y breakeven since 2010: mean -0.04 bp, sd 6.5
+  buying at the auction instead of 5 days earlier saved -0.1 bp on average (x 18.1 duration = -0.01 points per $100 of TLT switched)
+  by year, mean 5-day breakeven change before / after:
+    2010-2014: n=13  before  +0.5  after  +4.7
+    2015-2019: n=14  before  +1.6  after  +2.5
+    2020-2023: n= 8  before  -2.8  after  +1.4
+    2024-2026: n= 6  before  -0.7  after  -0.5
+  auction day itself (close-to-close): mean -0.3 bp, t -0.4, fell in 46%
+  10 days after, last 6 auctions: -4, -5, -10, -1, -1, +1 bp

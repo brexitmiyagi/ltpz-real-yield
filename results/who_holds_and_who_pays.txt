@@ -1,0 +1,28 @@
+Primary dealer net TIPS positions (NY Fed, weekly)
+  latest 2026-11-25: $38.4bn; record $41.1bn on 2026-11-04
+  five biggest weeks since 2013: 14 Oct 2026, 04 Nov 2026, 11 Nov 2026, 18 Nov 2026, 25 Nov 2026
+  30 Sep 2026 $34.4bn; 2025 average $26.6bn; 2019 average $13.0bn
+  over 11 years: latest $0.81bn, 2026 average $1.01bn, 2025 average $0.16bn
+  2 years or less: latest $26.5bn
+
+30-year TIPS auctions, share of the non-Fed allotment
+  2023-02-28  investment funds  58.8%  foreign  25.8%  dealers  11.0%  pensions+insurers  3.8%  Fed $2.04bn
+  2023-08-31  investment funds  79.2%  foreign  11.8%  dealers   5.3%  pensions+insurers  3.6%  Fed $0.83bn
+  2024-02-29  investment funds  73.2%  foreign  16.9%  dealers   9.2%  pensions+insurers  0.2%  Fed $0.39bn
+  2024-08-30  investment funds  81.2%  foreign  11.1%  dealers   7.5%  pensions+insurers  0.0%  Fed $0.00bn
+  2025-02-28  investment funds  83.9%  foreign   7.6%  dealers   7.8%  pensions+insurers  0.1%  Fed $0.91bn
+  2025-08-29  investment funds  85.0%  foreign   9.8%  dealers   4.6%  pensions+insurers  0.0%  Fed $0.00bn
+  2026-02-27  investment funds  81.0%  foreign  14.9%  dealers   3.6%  pensions+insurers  0.1%  Fed $0.00bn
+  2026-08-31  investment funds  78.2%  foreign  17.1%  dealers   3.3%  pensions+insurers  0.0%  Fed $1.03bn
+
+TIPS outstanding 31 Oct 2026 (MSPD): $2,157.4bn; Fed holds $388.7bn (18%)
+Expected extra cost of TIPS over nominal debt, per year, = (expected CPI - breakeven) x outstanding
+  using SPF 10-year CPI 2.49% vs 10y breakeven 2.11%: 0.38 pts -> $8.2bn a year
+  using Cleveland Fed 10-year expected inflation 2.67% vs 10y breakeven 2.11%: 0.56 pts -> $12.0bn a year
+
+Dealer TIPS positions as a share of TIPS outstanding (October average position / 31 Oct outstanding)
+  Oct 2013: 0.35%
+  Oct 2019: 0.97%
+  Oct 2024: 0.98%
+  Oct 2025: 1.24%
+  Nov 2026: 1.85%

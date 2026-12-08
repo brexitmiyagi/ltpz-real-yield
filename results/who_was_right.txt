@@ -1,0 +1,20 @@
+
+10-year horizon (breakeven: T10YIE)
+  all windows, starts Jan 2003-Oct 2016: 165 months, CPI beat the breakeven in 52% of all months; when the model was 0.3+ above: 89% of 19
+  windows ending before 2020 (starts to Dec 2009): 84 months, CPI beat the breakeven in 27% of all months; when the model was 0.3+ above: 88% of 16
+    those months: years [2003, 2008, 2009]; CPI 1.97 vs model 1.98 vs breakeven 1.39
+  regression, windows ending before 2020: CPI minus breakeven = -0.40 +1.25 x (model minus breakeven); t on slope 24.4, R2 0.50, n=84
+  tested on later starts (Jan 2010-Oct 2016, these windows include 2021-22): sign right 26%, out-of-sample R2 -2.35
+  later starts scored on core CPI instead (81 months): sign right 23%, core beat the breakeven in 79%; with the model 0.3+ above: 100% of 3
+  Nov 2026: model 2.67 vs breakeven 2.20 (spread 0.47); pre-2020 fit implies CPI beats the breakeven by +0.19 a year
+
+5-year horizon (breakeven: T5YIE)
+  all windows, starts Jan 2003-Oct 2021: 225 months, CPI beat the breakeven in 58% of all months; when the model was 0.3+ above: 88% of 34
+  windows ending before 2020 (starts to Dec 2014): 144 months, CPI beat the breakeven in 36% of all months; when the model was 0.3+ above: 84% of 25
+    those months: years [2003, 2005, 2007, 2008, 2009, 2014]; CPI 2.25 vs model 1.99 vs breakeven 1.20
+  regression, windows ending before 2020: CPI minus breakeven = -0.02 +1.20 x (model minus breakeven); t on slope 10.0, R2 0.60, n=144
+  tested on later starts (Jan 2015-Oct 2021, these windows include 2021-22): sign right 51%, out-of-sample R2 -4.91
+  later starts scored on core CPI instead (81 months): sign right 53%, core beat the breakeven in 100%; with the model 0.3+ above: 100% of 9
+  Nov 2026: model 2.72 vs breakeven 2.24 (spread 0.48); pre-2020 fit implies CPI beats the breakeven by +0.55 a year
+
+ACM 10-year term premium 0.87 on 27 Nov 2026; last at or above before 2026: Apr 2011; start of 2026 0.57

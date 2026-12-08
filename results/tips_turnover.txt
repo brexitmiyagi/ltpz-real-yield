@@ -1,0 +1,9 @@
+TIPS turnover relative to nominal coupons (dealer daily volume / outstanding), 2013-04 to 2026-11
+  now 0.35 (2026-11); median 0.35; percentile 46; 2013-2019 average 0.31; low 0.21 (2014-09)
+  TIPS volume now $22.9bn a day, 1.05% of outstanding; nominal coupons 3.03%
+  Mar 2020: relative turnover 0.34
+  2022: relative turnover 0.41
+  2025: relative turnover 0.35
+  Sep-Nov 2026: relative turnover 0.35
+  long end: TIPS over 11 years as % of nominal coupons over 11 years, by volume: now 1.90%; median since 2013 3.13%; percentile 14; 2025 average 2.02%
+  corr with the Cleveland gap since 2013-04: levels -0.30, 3-month changes -0.27

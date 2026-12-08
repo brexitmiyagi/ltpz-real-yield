@@ -1,0 +1,14 @@
+1. March 2020, TIPS noise by day (bp)
+   09 Mar 4.5, 12 Mar 7.7, 16 Mar 7.6, 18 Mar 8.2, 19 Mar 9.4, 20 Mar 7.9, 23 Mar 6.8, 24 Mar 6.1, 31 Mar 6.6
+   peak 9.4 on 19 Mar; the month-end reading was 6.6
+
+2. Bond count and a fixed maturity band
+   corr(noise, number of bonds) +0.11; bonds 3 to 38
+   5-25 year band: corr with the full index 0.92; now 2.9 bp, median 2.9, percentile 46, Nov 2008 20.4
+   with at least 20 bonds (2010 on): median 4.3 bp, now 4.3, percentile 48
+
+3. Nominal notes and bonds, same measure, quarter-ends
+   now 6.1 bp (198 bonds); median since 2003 3.7; percentile 88; max 17.3 (Dec 2008)
+   March 2020 by day: 09 Mar 4.3, 12 Mar 4.8, 16 Mar 4.0, 18 Mar 6.0, 19 Mar 7.0, 20 Mar 6.0, 23 Mar 4.8, 24 Mar 4.1, 31 Mar 3.2
+   corr with TIPS noise at the same quarter-ends: 0.78
+   by year (average of quarter-ends): 2003 3.6, 2004 2.7, 2005 2.6, 2006 3.1, 2007 3.1, 2008 9.0, 2009 5.4, 2010 3.8, 2011 3.2, 2012 2.7, 2013 3.7, 2014 4.0, 2015 4.3, 2016 4.0, 2017 3.3, 2018 1.4, 2019 1.9, 2020 2.7, 2021 3.5, 2022 7.8, 2023 7.0, 2024 4.7, 2025 4.8, 2026 5.6

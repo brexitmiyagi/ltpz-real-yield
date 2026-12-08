@@ -1,0 +1,4 @@
+path,probability,cpi,breakeven_change_bp,n30_change_bp,switch_pnl
+"Fed keeps credibility: CPI eases, the gap closes mostly from the model side",0.5,2.7,10,-25,1.3
+"Inflation sticks: CPI stays near today's pace, breakevens reprice",0.25,3.5,40,50,7.7
+"Growth breaks: recession, oil falls, breakevens drop first",0.25,2.0,-35,-75,-6.9

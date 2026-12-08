@@ -1,0 +1,30 @@
+LTPZ, 31 Dec 2025 to 3 Dec 2026, % (holdings from N-PORT at 31 Dec 2025)
+  modified duration at start: 18.1
+  reference CPI 325.578 -> 336.977: 3.50%
+  carry              2.34
+  inflation          3.56
+  nominal_move     -11.75
+  breakeven_move    -1.62
+  fee               -0.18
+  model total       -7.66   actual -7.59   other  0.07
+
+TLT, same window (holdings from N-PORT at 30 Nov 2025, yields rolled to 31 Dec)
+  modified duration at start: 16.0
+  carry              4.48
+  nominal_move      -9.26
+  fee               -0.14
+  model total       -4.92   actual -4.38   other  0.54
+
+LTPZ minus TLT, actual: -3.21 pts
+  from LTPZ's longer duration and the bigger nominal move at its maturities: -2.49
+  from breakevens falling: -1.62
+  from income: LTPZ carry+inflation 5.90 vs TLT carry 4.48 = 1.42
+  fees, rebalancing and model error: -0.52
+
+TLT scaled to LTPZ's duration (x1.13): rate move -10.49
+  DGS10: 4.18 -> 5.08
+  DGS20: 4.79 -> 5.47
+  DGS30: 4.84 -> 5.42
+  DFII10: 1.93 -> 2.95
+  DFII20: 2.39 -> 3.17
+  DFII30: 2.62 -> 3.30

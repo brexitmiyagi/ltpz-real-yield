@@ -1,0 +1,14 @@
+NY Fed primary dealer data, latest week 2026-11-25, $bn net (long minus short)
+  weekly changes, 2022 on: corr(TIPS total, nominal 7y+) +0.07, corr(TIPS 6y+, nominal 7y+) +0.09  (n=255)
+  weekly changes, 2026: corr(TIPS total, nominal 7y+) +0.18, corr(TIPS 6y+, nominal 7y+) +0.15  (n=47)
+  2025 average : TIPS   26.6  TIPS 6y+   3.7  nominal 7y+  115.5  TIPS repo  241.5  TIPS reverse repo  217.0
+  Jan-Sep 2026 : TIPS   30.8  TIPS 6y+   3.5  nominal 7y+  156.6  TIPS repo  276.7  TIPS reverse repo  241.6
+  Oct-Nov 2026 : TIPS   37.6  TIPS 6y+   3.9  nominal 7y+  145.8  TIPS repo  273.2  TIPS reverse repo  224.3
+  latest: TIPS 38.4, nominal 7y+ 153.8, TIPS repo 283.7, reverse repo 233.4
+  TIPS reverse repo record: 270.0 on 2026-05-06; latest rank among 700 weeks: 41
+  TIPS repo record: 305.4 on 2026-05-06; latest rank: 10
+  weekly changes 2022 on: corr(TIPS <=2y, nominal coupons <=2y) +0.14, corr(TIPS <=2y, bills) -0.13
+  2025 average: TIPS <=2y 17.9, nominal coupons <=2y 70.1
+  Oct-Nov 2026: TIPS <=2y 26.1, nominal coupons <=2y 58.0
+  Cleveland gap vs dealer TIPS, monthly since 2013: corr of levels 0.40, of 3-month changes 0.15 (n=164)
+  change, 2025 average to Oct-Nov 2026: TIPS <=2y +8.1, nominal coupons <=2y -12.0

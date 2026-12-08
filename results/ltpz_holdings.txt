@@ -1,0 +1,18 @@
+LTPZ at 30 Sep 2026 (N-PORT)
+  TIPS held: 15, maturities 2042-02-15 to 2056-02-15
+  TIPS market value: $1,010.0m
+  weighted real yield: 3.32%
+  weighted modified duration: 18.1 years
+  weighted price per 100 of adjusted principal: 67.2
+  weighted coupon: 1.12%
+  Fed share of these bonds, fund-weighted: 29.0%
+    Fed owns 53.1% of the 2046 bond
+    Fed owns 52.8% of the 2048 bond
+    Fed owns 48.0% of the 2043 bond
+  bonds the Fed changed in the last year: 1
+
+LTPZ share sales and redemptions by quarter (N-PORT B.6), $m
+  2025-12-31: sales    26.8  redemptions   15.9  net    10.9  quarter return  -1.24%  net assets    685.2
+  2026-03-31: sales     2.6  redemptions   42.0  net   -39.4  quarter return  -1.49%  net assets    636.7
+  2026-06-30: sales    96.9  redemptions   20.3  net    76.6  quarter return   1.69%  net assets    707.9
+  2026-09-30: sales   409.2  redemptions    7.3  net   402.0  quarter return  -9.12%  net assets   1012.1

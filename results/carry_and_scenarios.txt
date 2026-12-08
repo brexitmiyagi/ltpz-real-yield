@@ -1,0 +1,29 @@
+Reference CPI (CPI-U NSA, three-month lag)
+  1 Oct 2026 333.918  1 Dec 2026 336.940  1 Jan 2027 337.511
+  principal growth 1 Oct to 1 Jan, already fixed: 1.08% (4.4% annualised)
+  principal growth over the year to 1 Dec 2026: 3.74%
+  CPI-U (SA) year to Sep 2026: 3.72%
+
+Real-yield shift since 30 Sep (avg of 20y and 30y): -2 bp
+LTPZ real yield now, estimated: 3.30%
+
+LTPZ 12-month total return, % (after the 0.20% fee), by real-yield move and CPI over the year
+ real_yield_change_bp  real_return_pct  cpi_2.0  cpi_2.5  cpi_3.0  cpi_3.5
+                 -100            22.79     25.0     25.7     26.3     26.9
+                  -50            12.56     14.6     15.2     15.7     16.3
+                  -25             7.82      9.8     10.3     10.9     11.4
+                    0             3.32      5.2      5.7      6.2      6.7
+                   25            -0.97      0.8      1.3      1.8      2.3
+                   50            -5.05     -3.3     -2.9     -2.4     -1.9
+                  100           -12.62    -11.1    -10.6    -10.2     -9.8
+
+Base case (no yield change, CPI 2.5%): 5.7%  vs 1-year bill 4.71%  3-month bill 4.22%
+  real yields can rise about 6 bp before LTPZ trails the 1-year bill
+
+Breakeven at LTPZ's maturities (avg of 20y and 30y): 2.21%; duration 18.1
+LTPZ minus a same-duration nominal Treasury over 12 months, pts (+46bp = half the Cleveland gap closes, +93bp = all of it)
+ cpi  be_-25bp  be_+0bp  be_+25bp  be_+46bp  be_+93bp
+ 2.0      -4.9     -0.4       4.1       7.9      16.4
+ 2.5      -4.4      0.1       4.6       8.4      16.9
+ 3.0      -3.9      0.6       5.1       8.9      17.4
+ 3.5      -3.4      1.1       5.6       9.4      17.9

@@ -1,0 +1,33 @@
+Svensson fit through 36 TIPS on 04 Dec 2026; fit error (sd of residuals) 3.2 bp
+Long TIPS: real yield, off the curve (bp, + = cheap), Fed share of the bond
+       2041-02-15  2.125%  price  88.59  yield 3.13%  off curve  -2.1 (plain Nelson-Siegel  -0.6)  Fed 62.6%
+  LTPZ 2042-02-15  0.750%  price  70.78  yield 3.19%  off curve  +0.7 (plain Nelson-Siegel  +3.1)  Fed 36.1%
+  LTPZ 2043-02-15  0.625%  price  67.41  yield 3.22%  off curve  +0.7 (plain Nelson-Siegel  +3.9)  Fed 48.0%
+  LTPZ 2044-02-15  1.375%  price  75.28  yield 3.26%  off curve  +2.0 (plain Nelson-Siegel  +5.7)  Fed 27.6%
+  LTPZ 2045-02-15  0.750%  price  65.44  yield 3.29%  off curve  +2.1 (plain Nelson-Siegel  +6.2)  Fed 19.5%
+  LTPZ 2046-02-15  1.000%  price  67.47  yield 3.30%  off curve  +1.4 (plain Nelson-Siegel  +5.6)  Fed 53.1%
+  LTPZ 2047-02-15  0.875%  price  64.34  yield 3.31%  off curve  +0.8 (plain Nelson-Siegel  +4.8)  Fed 36.0%
+  LTPZ 2048-02-15  1.000%  price  64.94  yield 3.32%  off curve  +0.5 (plain Nelson-Siegel  +4.0)  Fed 52.8%
+  LTPZ 2049-02-15  1.000%  price  63.91  yield 3.31%  off curve  -1.0 (plain Nelson-Siegel  +1.9)  Fed 45.6%
+  LTPZ 2050-02-15  0.250%  price  50.66  yield 3.32%  off curve  -0.5 (plain Nelson-Siegel  +1.4)  Fed 15.8%
+  LTPZ 2051-02-15  0.125%  price  47.38  yield 3.30%  off curve  -2.1 (plain Nelson-Siegel  -1.4)  Fed 26.1%
+  LTPZ 2052-02-15  0.125%  price  46.00  yield 3.30%  off curve  -1.9 (plain Nelson-Siegel  -2.7)  Fed 15.0%
+  LTPZ 2053-02-15  1.500%  price  68.47  yield 3.31%  off curve  -0.0 (plain Nelson-Siegel  -2.4)  Fed 15.2%
+  LTPZ 2054-02-15  2.125%  price  78.81  yield 3.31%  off curve  +1.3 (plain Nelson-Siegel  -2.9)  Fed  2.3%
+  LTPZ 2055-02-15  2.375%  price  83.19  yield 3.29%  off curve  +0.7 (plain Nelson-Siegel  -5.5)  Fed  5.1%
+  LTPZ 2056-02-15  2.375%  price  83.19  yield 3.27%  off curve  -0.1 (plain Nelson-Siegel  -8.4)  Fed  5.7%
+  long bonds, Svensson: every one within 2.1 bp of the curve; plain Nelson-Siegel leaves a wave from +6.2 to -8.4
+
+2046 and 2048 against the average of their neighbours (2045/2047 and 2047/2049), bp, + = yields less (rich)
+  2046: now -0.2; average over 40 dates -0.3; richer than neighbours on 20% of dates
+  2048: now -0.7; average over 40 dates -0.3; richer than neighbours on 30% of dates
+  Fed share now: 2045 19.5%, 2046 53.1%, 2047 36.0%, 2048 52.8%, 2049 45.6%
+
+Pooled, TIPS with 10+ years, 40 dates, 17 bonds: off-curve bp on Fed share (%)
+  -0.24 bp per 10 points of Fed ownership (t -0.9, clustered by bond); coupon -0.96 bp per 1% (t -1.4)
+  adding price level: -0.42 bp per 10 points (t -1.5)
+  within the same bond over time: +0.54 bp per 10 points (t 0.5)
+
+LTPZ weighted off-curve position now: +0.6 bp
+  cheapest LTPZ bonds: 2045 +2.1, 2044 +2.0, 2046 +1.4
+  richest LTPZ bonds: 2051 -2.1, 2052 -1.9, 2049 -1.0

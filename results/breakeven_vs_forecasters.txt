@@ -1,0 +1,13 @@
+SPF 2026-10-01: median 10-year CPI 2.49%
+  10y breakeven, survey-month average 2.20%, latest 2.11% (2026-12-04)
+  gap now 0.38 pts
+  last time the SPF median was higher: 2022-10-01 (2.95)
+
+Scored quarters: 55 (2003-01-01 to 2016-10-01), 10 years of CPI after each
+  forecasters closer in 49% of them
+  correlation of the gap with (realized minus breakeven): 0.53
+  quarters with breakeven 0.3+ below forecasters: 17
+    realized CPI beat the breakeven by 0.85 pts a year on average
+    forecasters closer in 65% of them
+    realized below breakeven in 1 of them
+    years covered: [2003, 2008, 2009, 2010, 2011, 2012, 2014, 2015, 2016]

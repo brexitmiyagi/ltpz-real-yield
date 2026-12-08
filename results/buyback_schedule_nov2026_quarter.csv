@@ -1,0 +1,21 @@
+op,prior_quarter,type,bucket,max_bn
+11/4/2026,True,Liquidity Support,Nominal 10Y to 20Y,6.0
+11/5/2026,True,Liquidity Support,Nominal 1Mo to 2Y,4.0
+11/12/2026,False,Liquidity Support,TIPS 1Y to 10Y,0.75
+11/17/2026,False,Liquidity Support,Nominal 20Y to 30Y,6.0
+11/19/2026,False,Liquidity Support,Nominal 7Y to 10Y,4.0
+12/2/2026,False,Liquidity Support,Nominal 10Y to 20Y,6.0
+12/3/2026,False,Cash Management,Nominal 1Mo to 2Y,12.5
+12/8/2026,False,Liquidity Support,Nominal 20Y to 30Y,6.0
+12/16/2026,False,Cash Management,Nominal 1Mo to 2Y,12.5
+12/17/2026,False,Liquidity Support,Nominal 5Y to 7Y,4.0
+12/22/2026,False,Liquidity Support,Nominal 10Y to 20Y,6.0
+1/6/2027,False,Liquidity Support,Nominal 20Y to 30Y,6.0
+1/7/2027,False,Liquidity Support,Nominal 2Y to 3Y,4.0
+1/12/2027,False,Liquidity Support,Nominal 10Y to 20Y,6.0
+1/14/2027,False,Liquidity Support,TIPS 10Y to 30Y,0.5
+1/20/2027,False,Liquidity Support,Nominal 3Y to 5Y,4.0
+1/21/2027,False,Liquidity Support,Nominal 1Mo to 2Y,4.0
+1/26/2027,False,Liquidity Support,Nominal 20Y to 30Y,6.0
+2/4/2027,False,Liquidity Support,TIPS 1Y to 10Y,0.75
+2/9/2027,False,Liquidity Support,Nominal 10Y to 20Y,6.0

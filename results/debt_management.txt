@@ -1,0 +1,17 @@
+Long nominal buyback days since Jan 2024: 61, $145.6bn accepted; since 24 Sep 2026 $41.3bn
+Same-day effect per $1bn bought back (OLS, constant + nominal $bn + TIPS $bn), bp:
+  n30: -0.352 (t -1.53) per $1bn long nominal; +1.69 (t +1.02) per $1bn TIPS
+  r30: -0.223 (t -1.20) per $1bn long nominal; +1.17 (t +0.88) per $1bn TIPS
+  be30: -0.129 (t -1.48) per $1bn long nominal; +0.52 (t +0.83) per $1bn TIPS
+  be20: -0.165 (t -1.74) per $1bn long nominal; +1.03 (t +1.52) per $1bn TIPS
+  be10: -0.151 (t -1.38) per $1bn long nominal; +0.66 (t +0.84) per $1bn TIPS
+  implied same-day breakeven drag from the $41.3bn since 24 Sep: -5.3 to -6.8 bp (if none of it reversed)
+
+Marketable debt mix, 31 October (MSPD table 1)
+  2023-10-31: bills 21.0%, TIPS 7.56%
+  2024-10-31: bills 22.1%, TIPS 7.27%
+  2025-10-31: bills 22.0%, TIPS 6.93%
+  2026-10-31: bills 23.0%, TIPS 6.71%
+
+30 Sep - 1 Dec 2026: 30y breakeven moved -15 bp; long nominal buybacks in the window $31.2bn -> same-day drag -4.0 bp at the 30y coefficient
+Cleveland gap: median since 2003 0.38, Sep 2026 0.66, Nov 2026 0.93

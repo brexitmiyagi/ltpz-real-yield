@@ -1,0 +1,23 @@
+Real yields on 2026-12-03
+  30y: 3.30%  (series from 2010-02-22; days at or above, by year: {2026: 10})
+       end-2025 2.62%  max 3.37% on 2026-10-05
+  20y: 3.17%  (series from 2004-07-27; days at or above, by year: {2008: 5, 2026: 8})
+       end-2025 2.39%  max 3.35% on 2008-10-31
+  10y: 2.95%  (series from 2003-01-02; days at or above, by year: {2008: 16, 2026: 2})
+       end-2025 1.93%  max 3.15% on 2008-11-21
+
+Nominal yields and breakevens
+  30y: nominal 5.42%  breakeven end-2025 2.22  30 Sep 2.31  now 2.12
+  20y: nominal 5.47%  breakeven end-2025 2.40  30 Sep 2.50  now 2.30
+  10y: nominal 5.08%  breakeven end-2025 2.25  30 Sep 2.36  now 2.13
+
+Long TIPS auctions 1998-2026: 59. Priced at or above today's 3.30%: 6
+  most recent of those: 2001-10-10 at 3.465%
+  latest long auction: 2026-08-20 29-Year 6-Month at 2.973%, bid-to-cover 2.82, $9.03bn
+
+Fed longer-run median 3.2% (SEP 2026-09-16), real neutral 1.2%
+  30y real minus that, now: 2.10 pts; previous high 1.89 (2026-09-16); first SEP -1.54 (2012-01-25)
+  longer-run median at start of 2026: 3.0%
+
+CBO real potential GDP growth, 2026Q4 to 2036Q4: 1.93% a year
+  10y real yield minus that: 1.02 pts

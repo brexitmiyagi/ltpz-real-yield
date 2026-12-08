@@ -1,0 +1,24 @@
+Real-yield beta to nominal yields, 20-30y average, weekly changes
+  since 2010  : beta 0.70  (R2 0.66, n=875)
+  last 2 years: beta 0.79  (R2 0.91, n=105)
+  2026        : beta 0.82  (R2 0.93, n=49)
+
+Sizing, per $100 taken out of TLT
+  same duration: $82 of LTPZ, $18 in bills
+  same expected rate exposure (beta 0.79): $104 of LTPZ
+
+Entry: breakeven at LTPZ's maturities 2.21% (20y 2.30, 30y 2.12) on 2026-12-03
+  target: 2.46%  (+25 bp) -> about +4.5% on the LTPZ leg against same-duration nominals
+  stop: 1.96%  (-25 bp) -> about -4.5% on the LTPZ leg against same-duration nominals
+
+CPI-U NSA, average monthly change 2010-2025 (ex 2020-22), %:
+  1:+0.38  2:+0.42  3:+0.47  4:+0.34  5:+0.25  6:+0.13  7:+0.03  8:+0.16  9:+0.18  10:-0.01  11:-0.19  12:-0.14
+
+Inflation accrual vs the 2.21% breakeven (annual CPI assumption -> accrual, % of principal)
+  CPI 2.0%: 3m -0.14 (vs 0.55 breakeven pro rata)  6m +1.12 (vs 1.10)  12m +2.17 (vs 2.21)
+  CPI 2.5%: 3m -0.06 (vs 0.55 breakeven pro rata)  6m +1.33 (vs 1.10)  12m +2.63 (vs 2.21)
+  CPI 3.0%: 3m +0.03 (vs 0.55 breakeven pro rata)  6m +1.54 (vs 1.10)  12m +3.09 (vs 2.21)
+  already fixed by published CPI, 4 Dec to 1 Jan: 0.15%
+
+Roll-down over a year (slope between 20y and 30y): LTPZ +0.24%, TLT -0.07%
+Income: LTPZ real yield about 3.30% plus inflation, TLT yield to maturity 5.43%

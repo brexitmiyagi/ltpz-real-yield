@@ -1,0 +1,23 @@
+TIPS noise (RMS distance from a Nelson-Siegel curve, bonds with 3-30 years left), Jun 2003 to 04 Dec 2026, 286 dates
+  now 4.3 bp (36 bonds); median 4.0; percentile 56; max 45.2 (Nov 2008)
+    2003: average 2.4 bp
+    2005: average 1.8 bp
+    2008: average 11.5 bp
+    2009: average 11.2 bp
+    2012: average 3.6 bp
+    2016: average 4.7 bp
+    2019: average 3.6 bp
+    2020: average 4.2 bp
+    2022: average 7.0 bp
+    2024: average 4.6 bp
+    2025: average 4.1 bp
+Newest 10-year TIPS against the curve (negative = rich): now -5.4 bp; median since 2003 -2.4; percentile 30
+
+Cleveland gap vs TIPS noise, monthly, Jun 2003-Nov 2026 (n=282): corr levels 0.36, corr 3-month changes 0.44
+  gap = 0.13 + 0.033 x noise (t 4.5, R2 0.14, fit to Dec 2025)
+  at today's noise (4.4 bp) that predicts a gap of 0.28; actual 0.93 (Nov 2026); unexplained by liquidity +0.65
+  2008-09 crisis: gap averaged 1.02, noise 20.1 bp
+  2015-16: gap averaged 0.71, noise 4.6 bp
+  now: gap averaged 0.89, noise 4.4 bp
+10-year pre-2020 wide-gap months: calm TIPS market (noise under 8 bp) 4 months, CPI beat the breakeven in 50%; stressed 8 months, 100%; calm-month years [2003, 2008, 2009]
+5-year pre-2020 wide-gap months: calm TIPS market (noise under 8 bp) 11 months, CPI beat the breakeven in 64%; stressed 10 months, 100%; calm-month years [2003, 2005, 2007, 2008, 2009, 2014]

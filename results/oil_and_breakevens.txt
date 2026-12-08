@@ -1,0 +1,4 @@
+Brent: 115.91 on 30 Sep, 98.28 on 2026-12-01
+5y breakeven: beta 0.62 pts per 100% oil move, R2 0.22; 30 Sep to 2026-12-01: actual -16 bp, oil explains -10 bp, left over -6 bp
+5y5y forward: beta 0.20 pts per 100% oil move, R2 0.05; 30 Sep to 2026-12-01: actual -20 bp, oil explains -3 bp, left over -17 bp
+30y breakeven: beta 0.25 pts per 100% oil move, R2 0.09; 30 Sep to 2026-12-01: actual -15 bp, oil explains -4 bp, left over -11 bp

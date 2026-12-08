@@ -1,0 +1,6 @@
+approach,cpi_level_understatement_pct
+backcast,0.108
+interpolate,0.091
+forecast,0.145
+categorical_no_agebias,0.162
+categorical_agebias,0.196

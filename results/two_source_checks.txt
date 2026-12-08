@@ -1,0 +1,12 @@
+ok   Cleveland 10y expected inflation Nov 2026, Cleveland file vs FRED EXPINF10YR: 2.6663 vs 2.6663
+ok   10y breakeven 3 Dec, T10YIE vs DGS10 - DFII10: 2.1300 vs 2.1300
+ok   Aug 2026 30y TIPS total $bn, auction results vs allotment table: 9.0285 vs 9.0285
+ok   Fed 2056 TIPS $bn, allotment table vs SOMA par: 1.0284 vs 1.0284
+ok   TIPS outstanding Oct 2026 $bn, MSPD table 1 vs table 3: 2157.3959 vs 2157.3959
+ok   15 Sep TIPS buyback offered $bn, Fiscal Data vs TreasuryDirect XML: 2.0880 vs 2.0880
+ok   15 Sep TIPS buyback accepted $bn, Fiscal Data vs TreasuryDirect XML: 0.5000 vs 0.5000
+ok   CPI year to Sep 2026 %, SA vs NSA: 3.7173 vs 3.7377
+ok   LTPZ 30 Sep $m, net assets vs sum of positions: 1012.0570 vs 1010.1518
+ok   30y real yield 3 Dec %, FRED DFII30 vs LTPZ 2056 bond marked to 3 Dec: 3.3000 vs 3.2970
+
+10 of 10 cross-checks agree

@@ -1,0 +1,10 @@
+ice Index, or CPI). Their payments are supported by the full faith and credit of the United States. The TIPS in the Underlying Index have a minimum $1 billion of outstanding face value, have at least 15 years remaining to maturity and have interest and principal payments tied to inflation. Original issue zero coupon bonds can be included in the Underlying Index and the amounts outstanding of qualifying coupon securities are not reduced by any portions that
+
+Last February's roll, from the N-PORT holdings:
+  31 Dec 2025: oldest 2041-02-15 ($47.2m), newest 2055-02-15
+  31 Mar 2026: oldest 2042-02-15, newest 2056-02-15 ($13.6m)
+  out: ['2041-02-15']  in: ['2056-02-15']
+  years left on the Feb 2042 bond at 2027-01-31: 15.04
+  years left on the Feb 2042 bond at 2027-02-28: 14.97
+  Feb 2042 bond weight in LTPZ at 30 Sep 2026: 5.96% ($60.2m)
+  new 30-year TIPS: announce Thu, Feb 11, 2027, auction Thu, Feb 18, 2027, settle Fri, Feb 26, 2027, matures Thu, Feb 15, 2057

@@ -1,0 +1,20 @@
+Switch on the funds, average return by calendar month, % per $100 of TLT replaced (Oct 2009 - Nov 2026)
+   1: -0.06  (positive  53% of 17)
+   2: -0.07  (positive  47% of 17)
+   3: +0.06  (positive  59% of 17)
+   4: +0.90  (positive  65% of 17)
+   5: -0.99  (positive  41% of 17)
+   6: -0.77  (positive  41% of 17)
+   7: +0.70  (positive  76% of 17)
+   8: -0.85  (positive  41% of 17)
+   9: -0.63  (positive  59% of 17)
+  10: +1.91  (positive  67% of 18)
+  11: -0.27  (positive  44% of 18)
+  12: +0.01  (positive  65% of 17)
+  December to February: -0.04 a month; March to May: -0.01 a month
+
+12 months starting at the end of each month (entered at that month-end):
+  end of November (start in December)   : mean -0.51, median -0.36, positive 47% of 17
+  end of February (start in March)      : mean -0.46, median +0.64, positive 56% of 16
+  Nov-end, years with the gap at 0.5 or wider: 2015 +4.6, 2018 -6.9, 2022 +1.2
+  Feb-end, years with the gap at 0.5 or wider: 2016 +9.9, 2019 -8.6, 2023 +0.8, 2025 -1.3
