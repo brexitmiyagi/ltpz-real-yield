@@ -1,0 +1,11 @@
+component,approach,oct2025_1m_diff_pct,apr2026_1m_diff_pct
+rent,backcast,0.24,-0.23
+rent,interpolate,0.26,-0.26
+rent,forecast,0.44,-0.44
+rent,categorical_no_agebias,0.49,-0.48
+rent,categorical_agebias,0.53,-0.52
+oer,backcast,0.34,-0.34
+oer,interpolate,0.27,-0.27
+oer,forecast,0.42,-0.42
+oer,categorical_no_agebias,0.47,-0.47
+oer,categorical_agebias,0.59,-0.59
