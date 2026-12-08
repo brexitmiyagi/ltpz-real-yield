@@ -1,6 +1,6 @@
 # ltpz-real-yield
 
-Data and code behind my Seeking Alpha piece on PIMCO's 15+ Year U.S. TIPS ETF (LTPZ), December 2026. Rating: Hold over 12 months. The main finding: the TIPS discount against the Cleveland Fed model isn't a liquidity problem this time. A noise index built from the Treasury's own TIPS prices since 2003 sits at its median. And the history that favoured TIPS came mostly from stressed markets.
+Data and code behind my Seeking Alpha piece on PIMCO's 15+ Year U.S. TIPS ETF (LTPZ), December 2026. Rating: HOLD, adding around $43.65. The main finding: the real rate for 2036-46, the part of the curve LTPZ really owns, is above every month from 2003 to 2025 on both of my fitted curves and on the Fed Board's (3.64% on mine on 4 Dec, 3.61% on the Board's on 27 Nov), and a plain two-bond check gives 3.69%. When it was this high before, long TIPS beat cash over three and five years every time, but the Fed was always cutting or on hold, never hiking. Today it's hiking. I tried other angles along the way too (the gap to the Cleveland Fed model, a liquidity noise index, switch rules). Those scripts are still here, including the ones that didn't work out.
 
 Everything here is public data. Run the scripts and you should get the same numbers I used.
 
